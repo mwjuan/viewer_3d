@@ -1,23 +1,16 @@
-import logo from './logo.svg';
+import ThreeSixty from 'react-360-view'
 import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <ThreeSixty
+        amount={26}
+        imagePath="https://scaleflex.cloudimg.io/width/600/q35/https://scaleflex.ultrafast.io/https://scaleflex.airstore.io/demo/chair-360-36"
+        // imagePath="./images"
+        fileName="chair_{index}.jpg?v1"
+        // fileName="map.svg?v1"
+      />
     </div>
   );
 }
